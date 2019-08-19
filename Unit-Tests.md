@@ -71,7 +71,7 @@ A bundle is an user defined object in which we store all the resources. The
 bundle is stored in the fixture. The `TestFixture` allows you to specify
 a bundle during the creation of a fixture. But we recommend you to create
 the bundle during set-up.
-```
+```cpp
 /* Bundle */
 
 jtk_ArrayListBundle_t* jtk_ArrayListBundle_new() {
