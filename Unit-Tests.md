@@ -61,7 +61,7 @@ objects. We recommend you to bundle fixtures into resuable components.
 The following code snippets were extracted from the unit tests written for the
 `ArrayList` class.
 
-```
+```cpp
 jtk_TestCase_t* testCase =
     jtk_TestCase_new("testIsEmptyAfterClearing", jtk_ArrayListTest_getFixture(),
     (jtk_TestCaseTargetFunction_t)jtk_ArrayListTest_testIsEmptyAfterClearing);
