@@ -18,7 +18,7 @@ The `TestCase` class is a part of the **Unit Test Module**. It is declared in th
 You can invoke the `jtk_TestCase_new()` function to create a test case. The arguments
 are as follows: the name of the test case, the fixture (which is optional), and the
 target function which performs the assertions.
-```
+```cpp
 jtk_TestCase_t* testCase = jtk_TestCase_new("testEqualityOperatorWhenOperandsAreEqual",
     NULL, testEqualityOperatorWhenOperandsAreEqual);
 ```
@@ -39,7 +39,7 @@ Please refer the documentation for more information.
 
 In the `testEqualityOperatorWhenOperandsAreEqual` test case, we assert that
 two equal operands compared by the equality operator should result in `true`.
-```
+```cpp
 void testEqualityOperatorWhenOperandsAreEqual(jtk_TestCase_t* testCase, void* bundle) {
     jtk_TestCase_assertTrue(testCase, 272000 == 272000);
 }
@@ -105,7 +105,7 @@ jtk_TestFixture_t* jtk_ArrayListTest_getFixture() {
 
 Now, the test case can access the resources via the bundle.
 
-```
+```cpp
 void jtk_ArrayListTest_testIsEmptyAfterClearing(jtk_TestCase_t* testCase,
     jtk_ArrayListBundle_t* bundle) {
     
@@ -133,12 +133,12 @@ The `TestSuite` class is a part of the **Unit Test Module**. It is declared in t
 
 You can invoke the `jtk_TestSuite_new()` function to create a test suite. 
 
-```
+```cpp
 jtk_TestSuite_t* suite = jtk_TestSuite_new("ArrayListTest");
 ```
 
 You can add test cases to a test suite via `jtk_TestSuite_addCase()`.
-```
+```cpp
 jtk_TestCase_t* testCase1 =
     jtk_TestCase_new("testIsEmptyAfterClearing", jtk_ArrayListTest_getFixture(),
     (jtk_TestCaseTargetFunction_t)jtk_ArrayListTest_testIsEmptyAfterClearing);
@@ -151,7 +151,7 @@ jtk_TestSuite_addCase(suite, testCase2);
 ```
 
 You can even add test suites to a test suite by invoking `jtk_TestSuite_addSuite()`. 
-```
+```cpp
 jtk_TestSuite_addSuite(mainSuite, arrayListSuite);
 jtk_TestSuite_addSuite(mainSuite, hashMapSuite);
 ```
@@ -162,7 +162,7 @@ The `TestManager` is a facade for managing tests. You can provide a test suite
 and it will run all the test cases recursively, or simply a test case.
 
 You can invoke the `jtk_TestManager_new()` function to create a `TestManager`.
-```
+```cpp
 jtk_TestManager_t* manager = jtk_TestManager_new();
 ```
 
@@ -170,14 +170,14 @@ jtk_TestManager_t* manager = jtk_TestManager_new();
 
 You can run a test suite by invoking `jtk_TestManager_runSuite()`. The test manager
 recursively runs every test case in the suite.
-```
+```cpp
 jtk_TestManager_runSuite(suite);
 ```
 
 ### Running TestCase
 
 You can even run an individual test case by invoking `jtk_TestManager_runCase()`.
-```
+```cpp
 jtk_TestManager_runCase(testCase);
 ```
 
@@ -187,7 +187,7 @@ You can attach listeners to receive notifications regarding the progress of the
 tests. Register a test listener by invoking `jtk_TestManager_addTestListener()`.
 JTK is packaged with two test listeners: `ConsoleProgressListener` and
 `SimpleProgressListener`.
-```
+```cpp
 jtk_ConsoleProgressListener_t* consoleProgressListener =
     jtk_ConsoleProgressListener_new();
 jtk_TestListener_t* listener =
@@ -201,7 +201,7 @@ jtk_TestManager_addTestListener(manager, listener);
 You can detach listeners from a test manager to prevent the listener from
 receiving notifications. Unregister a test listener by invoking
 `jtk_TestManager_removeTestListener()`.
-```
+```cpp
 jtk_TestManager_removeTestListener(manager, listener);
 ```
 
