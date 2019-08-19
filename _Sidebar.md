@@ -1,3 +1,9 @@
-Introduction
-Nomenclature
-Arrays
+* [Introduction](https://github.com/itssamuelrowe/jtk/wiki/Introduction)  
+* [Installation](https://github.com/itssamuelrowe/jtk/wiki/Installation)  
+* [Nomenclature](https://github.com/itssamuelrowe/jtk/wiki/Nomenclature)  
+* [Modules](https://github.com/itssamuelrowe/jtk/wiki/Modules)  
+* [Collections](https://github.com/itssamuelrowe/jtk/wiki/Collections)  
+  * [Arrays](https://github.com/itssamuelrowe/jtk/wiki/Arrays)  
+  * [Lists](https://github.com/itssamuelrowe/jtk/wiki/Lists)  
+  * [Maps](https://github.com/itssamuelrowe/jtk/wiki/Maps)  
+* [Unit Tests](https://github.com/itssamuelrowe/jtk/wiki/Unit-Tests)  
