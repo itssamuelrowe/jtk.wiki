@@ -156,3 +156,38 @@ Scanning dependencies of target jtk-test
 [100%] Linking C executable jtk-test.exe
 [100%] Built target jtk-test
 ```
+
+## Installing JTK on Linux
+
+1. For compiling JTK on Linux, you need CMake and GNU Make (or any other make
+   utility that CMake is compatible with).
+2. Extract the source code to any directory of your choice, for the sake of this  
+   documentation we will refer this location as '/mnt/g/jtk'.
+3. Change the directory to '/mnt/g/jtk'.
+    ```
+    cd '/mnt/g/jtk'
+    ```
+4. Create a temporary directory for compiling the source code. For the sake of this
+   documentation we will refer to this directory as 'build'.
+   ```
+   mkdir build
+   ```
+5. Change directory to the newly created directory.
+   ```
+   cd build
+   ```
+6. Invoke CMake to generate make files. In this documentation, we show the  
+   commands to generate the default Makefiles, on my system GNU Makefiles is
+   the default target. You can easily generate other makefiles by specifying
+   the target make files using the `-G` flag.
+   ```
+   cmake ..
+   ```
+7. Invoke the GNU Make program.
+   ```
+   make
+   ```
+   This should compile the library. Archives and executable files should be  
+   produced in your current working directory. You can link the library to  
+   your project. As of this version, a plethora of warnings are generated.  
+   We are working to eradicate these warnings.
